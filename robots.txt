@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aweowi.github.io/sitemap.xml
